@@ -140,7 +140,7 @@ Async web scraper pulling token prices from gmgn.ai into a sync sheet. Multi-net
 
 ##### Recent releases
 <!-- recent_releases starts -->
-- [**freshguard-vision** v0.3.1](https://github.com/Abdulrahman-Elsmmany/freshguard-vision/releases/tag/v0.3.1) — 6mo ago
+- [**freshguard-vision** v0.3.1](https://github.com/Abdulrahman-Elsmmany/freshguard-vision/releases/tag/v0.3.1) — 7mo ago
 - [**freshguard-vision** v0.3.0](https://github.com/Abdulrahman-Elsmmany/freshguard-vision/releases/tag/v0.3.0) — 7mo ago
 - [**freshguard-vision** v0.2.0](https://github.com/Abdulrahman-Elsmmany/freshguard-vision/releases/tag/v0.2.0) — 7mo ago
 <!-- recent_releases ends -->
@@ -150,11 +150,11 @@ Async web scraper pulling token prices from gmgn.ai into a sync sheet. Multi-net
 
 ##### Recently active
 <!-- recent_activity starts -->
-- [**sifteriq-site**](https://github.com/Abdulrahman-Elsmmany/sifteriq-site) — `HTML` · 4d ago
+- [**sifteriq-site**](https://github.com/Abdulrahman-Elsmmany/sifteriq-site) — `HTML` · 5d ago
 - [**freelance-copilot**](https://github.com/Abdulrahman-Elsmmany/freelance-copilot) — `TypeScript` · 2w ago
 - [**Abdulrahman-Elsmmany.github.io**](https://github.com/Abdulrahman-Elsmmany/Abdulrahman-Elsmmany.github.io) — `HTML` · 3mo ago
 - [**markdown-preview-settings**](https://github.com/Abdulrahman-Elsmmany/markdown-preview-settings) — `CSS` · 5mo ago
-- [**freshguard-vision**](https://github.com/Abdulrahman-Elsmmany/freshguard-vision) — `Jupyter Notebook` · 6mo ago
+- [**freshguard-vision**](https://github.com/Abdulrahman-Elsmmany/freshguard-vision) — `Jupyter Notebook` · 7mo ago
 <!-- recent_activity ends -->
 
 </td>
